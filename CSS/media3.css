@@ -1,0 +1,22 @@
+.parent{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap ;
+}
+
+.child{
+    width: 300px;
+    height: 300px;
+    background-color: turquoise;
+    color: white;
+}
+
+@media all and (max-width: 450px){
+    .parent{
+        flex-direction: column;
+        align-items: center;
+    }
+    .child{
+        width: 100%;
+    }
+}

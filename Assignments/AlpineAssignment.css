@@ -7,6 +7,9 @@
 --pale-slate: #C8CFD8ff; */
 
 
+body{
+    width: 200vh;
+}
 
 .topbar{
     /* position: fixed;  */
@@ -26,11 +29,12 @@ a:hover{
 
 
 .back-btn{
-    margin-left: 50px;
+    /* margin-left: 50px; */
+    
 }
 
 .cart-btn{
-    margin-left: 440px;
+    /* margin-left: 440px; */
     border: none;
     background: none;
     font-weight: bold;
@@ -44,7 +48,7 @@ a{
 
 .Alpine{
     font-family: 'Eurostile', 'Microgramma', 'Bank Gothic', sans-serif;
-    margin-left: 480px;
+    /* margin-left: 480px; */
     letter-spacing: 6px;
     font-weight: 700;
 }

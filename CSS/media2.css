@@ -1,0 +1,41 @@
+.parent{
+    border: 5px dotted black;   
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+
+.child{
+    padding: 30px;
+    background-color: chocolate;
+    color :white;
+    text-align: center;
+}
+
+.child:nth-child(even){
+    background-color: gray;
+}
+
+@media all and (max-width: 850px){
+    .parent{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media all and (max-width: 470px){
+    .parent{
+        grid-template-columns: 1fr;
+    }
+    .box4{
+        display: none;
+    }
+}
+@media all and (max-width: 450px){
+    .parent{
+        grid-template-columns: 1fr;
+    }
+    .box4{
+        display: block;
+    }
+}
+

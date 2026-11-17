@@ -250,7 +250,21 @@ input{
 }
 
 .speaker{
-    background;
     display: inline-block;
     text-align: center;
 }
+
+@media all and (max-width: 1440px){
+    .navbar{
+        display: none;
+
+    }
+
+    .title-text{
+        display: block;
+    }
+
+    /* .title-text{
+        font-size: 100px;
+    }
+} */
