@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let age = Number(prompt('State your age'));
+        if (age > 0 && age < 3){
+            console.log(`You're a baby. you obviously dont know your age.`);
+        }
+        else if (age >= 3 && age < 13){
+            console.log(`You're a child. Go and play. get off the internet.`);
+        }
+        else if (age >= 13 && age < 20){
+            console.log(`You're a teenager. Go and read.`);
+        }
+        else if (age >= 20 && age < 35){
+            console.log(`You're among the Youth?? Get some work done!!`);
+        }
+        else if (age >= 35 && age < 50){
+            console.log(`You're an Adult? How are the kids?`);
+        }
+        else if (age >= 50){
+            console.log("Elder!!!!");
+        }
+        else{
+            console.log('invalid input bruh');
+        }
+
+        //BELOW IS WHAT IS CALLED A TENARY OPERATOR
+        const number = 10;
+        let state = number % 2 == 0 ? 'even' : 'odd';
+        console.log(`The number ${number}, is an ${state} number`);
+    </script>
+</body>
+</html>

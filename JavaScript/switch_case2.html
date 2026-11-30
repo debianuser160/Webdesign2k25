@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Continuation of SwitchCase Statement</title>
+</head>
+<body>
+    
+    <script>
+        let score = Number(prompt('Enter your score'));
+
+        switch (Math.round(score/10)) {
+            case 10:
+            case 9:
+            case 8:
+            case 7:
+                console.log('Grade A');
+                break;
+            case 6:
+                console.log('Grade B');
+                break;
+            case 5:
+                console.log('Grade C');
+                break;
+            case 4:
+            case 3:
+            case 2:
+            case 1:
+            case 0:
+                console.log('Grade F');
+                break;
+            default:
+                console.log('Bro thinks he\'s a hacker. ')
+        }
+    </script>
+</body>
+</html>

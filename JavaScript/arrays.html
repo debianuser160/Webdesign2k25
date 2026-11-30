@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays in JavaScript</title>
+</head>
+<body>
+    <script>
+        // an Array is a variable that is used to store multiple elements/values of different types
+
+        const students = ['Solomon','Faith', 'David', 'Praise'];
+
+        console.log(students);
+        console.log(students[0]);
+        console.log(students[1]);
+        console.log(students[2]);
+        console.log(students[3]);
+
+        let firstStudent = students[0];
+        console.log(firstStudent);
+
+        students[1] = 'Emmanuel';
+
+        console.log(students);
+
+        console.log(students.length);
+
+        for(let i = 0; i < students.length; i++){
+            //++i increments before printing the value. i++ prints the value before incrementing
+            console.log(students[i]);
+        }
+
+        let i = 0;
+
+        while(i < 4){
+            console.log(students[i]);
+            i++;
+        }
+    </script>
+</body>
+</html>
+

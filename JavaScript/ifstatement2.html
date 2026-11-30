@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Continuation of if statement in JavaScript</title>
+</head>
+<body>
+    <script>
+        let hour = Number(prompt('What is the time(hour)? '));
+        if(hour >= 0 && hour < 12){
+            console.log('Good Morning!');
+        }
+        else if(hour >= 12 && hour < 16){
+            console.log('Good afternoon!');
+        }
+        else if(hour >= 16 && hour < 19){
+            console.log('Good evening!');
+        }
+        else if(hour >= 20 && hour < 24){
+            console.log('Good night. Go to bed.😒');
+        }
+        else{
+            console.log('Nice timing. where on this earth has more than 24 hours?')
+        }
+    </script>
+</body>
+</html>
