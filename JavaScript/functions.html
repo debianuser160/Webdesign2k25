@@ -1,0 +1,44 @@
+<script>
+
+    // define the function
+    function greet(){
+        console.log('Good afternoon');
+    }
+
+    // Calling the function
+    greet();
+
+    // a parameter is a variable that brings information into the function
+
+    function greet2(x){
+        console.log(`Good afternoon, ${x}. now leave.`)
+    }
+
+    greet2('Clindav')
+
+    function greet3(){
+        let y = prompt('What time of day is it?');
+
+        if(y.toUpperCase() == 'M'){
+            console.log('Good Morning');
+        }
+        else if(y.toUpperCase() == 'A'){
+            console.log('Good Afternoon')
+        }
+        else if(y.toUpperCase() == 'E'){
+            console.log('Good Evening')
+        }
+        else{
+            console.log("M, A or E bro");
+        }
+    }
+
+    greet3();
+
+    function add(a, b){
+        let sum = a+b;
+        console.log(sum);
+    }
+
+    add(3,5);
+</script>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const colors = [];
+
+        while(true){
+            let color = prompt('Enter a color. Enter stop to end');
+
+            colors.unshift(color);
+
+            
+            if(color in colors){
+                console.log('Enter a different color');
+            }
+
+            if(color.toLowerCase() === 'stop'){
+                break;
+            }
+            
+        }
+        colors.shift();
+        console.log(colors);
+    </script>
+</body>
+</html>
